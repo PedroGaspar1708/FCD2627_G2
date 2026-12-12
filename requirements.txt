@@ -9,3 +9,4 @@ ipykernel
 xlsxwriter
 openpyxl
 shap
+ipywidgets
