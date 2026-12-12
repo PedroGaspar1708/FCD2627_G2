@@ -9,8 +9,6 @@ secrets.json
 # ==========================================
 # 2. Data and Datasets
 # ==========================================
-# Ignore raw/large datasets (prevents hitting GitHub's 100MB limit)
-data/raw/
 
 # Tabular formats and data files
 *.csv
@@ -23,6 +21,7 @@ data/raw/
 
 # Exception for data/processed
 !data/processed/*.xlsx
+!data/raw/*.xlsx
 
 # Binary formats and arrays
 *.h5
