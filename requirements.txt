@@ -7,5 +7,4 @@ fg-data-profiling
 ipykernel
 xlsxwriter
 openpyxl
-shap
 ipywidgets
